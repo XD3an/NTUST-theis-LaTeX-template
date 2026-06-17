@@ -104,6 +104,6 @@ xelatex main.tex
 - 浮水印可在 `common_env.tex` 中關閉（將 `\input{watermark/ntust_watermark.tex}` 注解掉）。
 - 圖、表、方程式編號格式統一為「章-序號」（如 `圖 2-1`、`表 2-1`）。
 
-## 授權
+## 參考
 
-本範本基於 [Overleaf 模板/ntust-thesis-template-2-dot-0-1-chinese-version/hddrsvzrskrv](https://www.overleaf.com/latex/templates/ntust-thesis-template-2-dot-0-1-chinese-version/hddrsvzrskrv) 修改而來。
+- 本範本基於 [Overleaf 模板/ntust-thesis-template-2-dot-0-1-chinese-version/hddrsvzrskrv](https://www.overleaf.com/latex/templates/ntust-thesis-template-2-dot-0-1-chinese-version/hddrsvzrskrv)
