@@ -1,0 +1,55 @@
+% this file is encoded in utf-8
+% v1.7
+
+\documentclass[12pt, a4paper]{ntust_report}
+
+\usepackage{fontspec}
+\usepackage{xeCJK}
+\usepackage[UTF8,heading = true]{ctex}
+
+
+% 英文字型
+\setmainfont[Mapping=tex-text]{Times New Roman}
+
+% 中文字型
+% 參考 https://www.overleaf.com/learn/latex/Questions/What_OTF/TTF_fonts_are_supported_via_fontspec%3F#Chinese
+\setCJKmainfont[AutoFakeBold={4}]{cwTeXKai}
+
+% 中文自動換行（必要）
+\XeTeXlinebreaklocale "zh"
+\XeTeXlinebreakskip = 0pt plus 1pt
+
+\setcounter{tocdepth}{3}
+\setcounter{secnumdepth}{3}
+
+\input{common_env}
+
+\begin{document}
+
+    \input{chinese_trans}
+
+    %---------------------------------------------------------
+    % 前頁：封面、摘要、誌謝、目錄等
+    % 實際內容由 names.tex, cabstract.tex, eabstract.tex,
+    %            ackn.tex, symbols.tex 決定
+    %---------------------------------------------------------
+    \input{frontpages/ntust_frontpages.tex}
+
+    %---------------------------------------------------------
+    % 論文主體：建議以「章」為檔案分割依據
+    %---------------------------------------------------------
+    %\input{example/example_body.tex}
+    \input{sections/1_introduction.tex}
+    \input{sections/2_related-work.tex}
+    \input{sections/3_method.tex}
+    \input{sections/4_result.tex}
+    \input{sections/5_discussion.tex}
+    \input{sections/6_conclusion.tex}
+
+    %---------------------------------------------------------
+    % 後頁：參考文獻、附錄、自傳
+    % 實際內容由 bib.bib, appendix.tex, vita.tex 決定
+    %---------------------------------------------------------
+    \input{backpages/ntust_backpages.tex}
+
+\end{document}

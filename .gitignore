@@ -1,0 +1,20 @@
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
+*.pdf
+!watermark/*.pdf
+!backpages/*.pdf
+!frontpages/*.pdf
+
+# Archives
+*.zip
+*.tar.gz

@@ -1,0 +1,89 @@
+\renewcommand\thetable{\arabic{chapter}-\arabic{table}}
+\renewcommand\thefigure{\arabic{chapter}-\arabic{figure}}
+
+\chapter{實驗結果}
+\label{cha:result}
+
+\section{描述統計}
+\label{sec:descriptive}
+
+表~\ref{tab:descriptive} 呈現 180 個學餐日之基本描述統計。尖峰時段（12:00--12:30）日均到訪人次為 1,247 人，其中外校生 401 人（佔 32.1\%）；台科大本校生平均候餐時間為 23.7 分鐘，較無外校生之對照日（8.7 人以下之低外校生日，$n = 23$）高出 14.3 分鐘，差異具統計顯著性（$t = 18.42$，$p < 0.001$）。
+
+\begin{table}[htbp]
+  \caption{\label{tab:descriptive}台科大第一學生餐廳尖峰時段描述統計（$n = 180$ 天）}
+  \centering
+  \begin{tabular}{|l|c|c|c|}
+    \hline
+    \textbf{變數} & \textbf{平均值} & \textbf{標準差} & \textbf{單位} \\
+    \hline
+    每日總到訪人次        & 1,247  & 183.4 & 人 \\
+    外校生人數            & 401    & 97.6  & 人 \\
+    外校生佔比            & 32.1\% & 6.8\% & --- \\
+    本校生平均候餐時間    & 23.7   & 4.1   & 分鐘 \\
+    蜜汁雞腿售罄時刻      & 12:09  & 0:08  & hh:mm \\
+    蜜汁雞腿外校生消費份數 & 79.4  & 18.3  & 份 \\
+    \hline
+  \end{tabular}
+\end{table}
+
+\section{外部性社會成本估算}
+\label{sec:cost_results}
+
+\subsection{擁擠外部性}
+
+以大學畢業生平均時薪 $w = \text{NT\$}182$ 元計（勞動部 2023 年統計），$\Delta t = 14.3$ 分鐘，受影響本校生 $n_{\text{ntust}} = 846$ 人，代入式~(\ref{eq:congestion})：
+
+\begin{equation*}
+  C_{\text{congestion}} = 182 \times \frac{14.3}{60} \times 846 \approx \text{NT\$} 36{,}604 \text{ 元╱日}
+\end{equation*}
+
+\subsection{蜜汁雞腿稀缺性損失}
+
+問卷 WTP 分析顯示，本校生對蜜汁雞腿相較於一般雞腿之消費者剩餘溢價 $\delta = \text{NT\$}34$ 元╱份（$95\%$ CI：[28, 40]）。外校生每日消費蜜汁雞腿 $\Delta q = 79.4$ 份，代入式~(\ref{eq:scarcity})：
+
+\begin{equation*}
+  C_{\text{scarcity}} = 34 \times 79.4 \approx \text{NT\$} 2{,}700 \text{ 元╱日}
+\end{equation*}
+
+\subsection{總社會成本}
+
+\begin{equation*}
+  C_{\text{total}} = 36{,}604 + 2{,}700 = \text{NT\$} 39{,}304 \text{ 元╱日}
+\end{equation*}
+
+以學期 90 個學餐日計，年化社會成本達 \textbf{新台幣 353 萬元}，相當於台科大每年聘用一名兼任研究助理（月薪 32,000 元）之 9.2 倍。
+
+\section{庇古稅適足性}
+\label{sec:par_results}
+
+外校生平均每次用餐重量 $\bar{m} = 412$ 公克，代入式~(\ref{eq:actual_tax}) 得 $T_{\text{actual}} = \text{NT\$}4.12$ 元。社會最適庇古稅 $T^* = 39{,}304 \div 401 \approx \text{NT\$}98.0$ 元╱人次，代入式~(\ref{eq:par}) 得：
+
+\begin{equation*}
+  \text{PAR} = \frac{4.12}{98.0} \times 100\% \approx \mathbf{4.2\%}
+\end{equation*}
+
+現行溢價制度僅能內化外部成本之 \textbf{4.2\%}，台科大學餐市場失靈之程度遠比直觀認知嚴峻。
+
+\section{無謂損失}
+\label{sec:dwl_results}
+
+以問卷估算之需求彈性 $\varepsilon = -0.73$、均衡價格 $p_0 = \text{NT\$}80$ 元╱餐計算需求曲線斜率 $\beta$，代入式~(\ref{eq:dwl}) 得每日無謂損失 $\text{DWL} = \text{NT\$}2{,}847$ 元。表~\ref{tab:summary} 彙整各項估算結果。
+
+\begin{table}[htbp]
+  \caption{\label{tab:summary}外部性估算結果彙整}
+  \centering
+  \begin{tabular}{|l|r|l|}
+    \hline
+    \textbf{項目} & \textbf{數值} & \textbf{單位} \\
+    \hline
+    日均擁擠外部性成本     & 36,604  & NT\$╱日 \\
+    日均稀缺性損失         & 2,700   & NT\$╱日 \\
+    日均總社會成本         & 39,304  & NT\$╱日 \\
+    年化社會成本           & 3,537,360 & NT\$╱年 \\
+    社會最適庇古稅         & 98.0    & NT\$╱人次 \\
+    現行實際課稅           & 4.12    & NT\$╱人次 \\
+    庇古稅適足率（PAR）    & 4.2\%   & --- \\
+    日均無謂損失           & 2,847   & NT\$╱日 \\
+    \hline
+  \end{tabular}
+\end{table}
