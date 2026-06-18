@@ -104,6 +104,34 @@ xelatex main.tex
 - 浮水印可在 `common_env.tex` 中關閉（將 `\input{watermark/ntust_watermark.tex}` 注解掉）。
 - 圖、表、方程式編號格式統一為「章-序號」（如 `圖 2-1`、`表 2-1`）。
 
+## 學校規範
+
+### 格式規範文件
+
+| 資源 | 說明 |
+|------|------|
+| [學位論文撰寫、編排規則及注意事項 (PDF)](https://www.gidle.ntust.edu.tw/var/file/6/1006/img/917029009.pdf) | 112.03.07 第211次教務會議通過，主要格式依據 |
+| [學位論文編排規範 (PDF)](https://www.academic.ntust.edu.tw/var/file/48/1048/img/2554/302010266.pdf) | 教務處版本，含封面、頁碼、字型等說明 |
+
+### 論文繳交與離校
+
+| 資源 | 說明 |
+|------|------|
+| [博碩士論文系統](https://library.ntust.edu.tw/p/412-1049-153.php?Lang=zh-tw) | 論文查詢與上傳入口 |
+| [研究生繳交電子及紙本論文流程](https://library.ntust.edu.tw/p/412-1049-3520.php?Lang=zh-tw) | 完整繳交步驟說明 |
+| [論文上傳說明 (PDF)](https://libraryfile.lib.ntust.edu.tw/training/guide/8uploadthesis.pdf) | 114學年度第2學期起適用 |
+| [論文裝訂格式 FAQ](https://library.ntust.edu.tw/p/405-1049-30509,c202.php?Lang=zh-tw) | 平裝／精裝封面顏色等細節 |
+| [畢業生離校手續須知](https://library.ntust.edu.tw/p/405-1049-30506,c202.php?Lang=zh-tw) | 離校程序說明 |
+| [NTUST 電子論文全文資料庫](https://etheses.lib.ntust.edu.tw/) | 查閱本校歷年論文 |
+| [臺灣博碩士論文知識加值系統](https://ndltd.ncl.edu.tw/) | 全國論文資料庫 |
+
+### 注意事項摘要
+
+- **PDF 前 3 頁順序**：封面 → 指導教授推薦書 → 資格審定書
+- **Turnitin 相似度**：須低於 30%（不含實驗方法與參考文獻）
+- **紙本繳交**：碩士可平裝或精裝；博士須精裝黑色封皮
+- **論文題目登錄**：112學年起須登入系統登錄題目與研究目標（口試學期的加退選截止日前）
+
 ## 參考
 
 - 本範本基於 [Overleaf 模板/ntust-thesis-template-2-dot-0-1-chinese-version/hddrsvzrskrv](https://www.overleaf.com/latex/templates/ntust-thesis-template-2-dot-0-1-chinese-version/hddrsvzrskrv)

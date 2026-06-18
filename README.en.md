@@ -104,6 +104,35 @@ xelatex main.tex
 - The watermark can be disabled in `common_env.tex` by commenting out `\input{watermark/ntust_watermark.tex}`.
 - Figure, table, and equation numbering follows the chapter-based format (e.g., Figure 2-1, Table 2-1).
 
+## Official Regulations
+
+### Format Guidelines
+
+| Resource | Description |
+|----------|-------------|
+| [Thesis Writing and Formatting Rules (PDF)](https://www.gidle.ntust.edu.tw/var/file/6/1006/img/917029009.pdf) | Approved at the 211th Academic Affairs Meeting (March 7, 2023) — primary format reference |
+| [Thesis Layout Specifications (PDF)](https://www.academic.ntust.edu.tw/var/file/48/1048/img/2554/302010266.pdf) | Office of Academic Affairs version; covers cover page, pagination, fonts, etc. |
+
+### Submission & Graduation
+
+| Resource | Description |
+|----------|-------------|
+| [Theses & Dissertations System](https://library.ntust.edu.tw/p/412-1049-153.php?Lang=zh-tw) | Thesis search and upload portal |
+| [Electronic & Print Thesis Submission Procedures](https://library.ntust.edu.tw/p/412-1049-3520.php?Lang=zh-tw) | Step-by-step submission guide |
+| [Thesis Upload Guide (PDF)](https://libraryfile.lib.ntust.edu.tw/training/guide/8uploadthesis_en.pdf) | Applicable from Semester 2, Academic Year 114 |
+| [Binding Format FAQ](https://library.ntust.edu.tw/p/405-1049-30509,c202.php?Lang=zh-tw) | Softcover/hardcover and cover color details |
+| [Graduation Check-out Procedures](https://library.ntust.edu.tw/p/405-1049-30506,c202.php?Lang=zh-tw) | Clearance procedures for graduating students |
+| [NTUST Electronic Thesis Full-Text Database](https://etheses.lib.ntust.edu.tw/) | Browse NTUST theses |
+| [National Digital Library of Theses and Dissertations in Taiwan](https://ndltd.ncl.edu.tw/) | National thesis database |
+
+### Key Requirements
+
+- **PDF page order**: Cover → Advisor Recommendation Form → Qualification Form
+- **Turnitin similarity**: Must be below 30% (excluding experimental methods and references)
+- **Print submission**: Master's — softcover or hardcover; Ph.D. — black hardcover only
+- **Thesis topic registration**: Required since Academic Year 112; must be submitted before the add/drop deadline of the defense semester
+- **Library contact**: `lib@mail.ntust.edu.tw` / `(02) 2737-6196`
+
 ## Credit
 
 Adapted from the [Overleaf template](https://www.overleaf.com/latex/templates/ntust-thesis-template-2-dot-0-1-chinese-version/hddrsvzrskrv).
